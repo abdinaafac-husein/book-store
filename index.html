@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Book Store Free</title>
+<link rel="stylesheet" href="book store.css">
+</head>
+<body>
+
+<!-- LOGIN -->
+<section id="login">
+  <h2>Login</h2>
+  <input type="text" id="loginName" placeholder="Username">
+  <input type="password" id="loginPassword" placeholder="Password">
+  <button onclick="login()">Login</button>
+  <p id="loginError"></p>
+</section>
+
+<!-- WEBSITE -->
+<div id="website" style="display:none;">
+
+<header>
+  <div class="container">
+    <h1>📚 Book Store (Free)</h1>
+    <nav>
+      <a onclick="showSection('home')">Home</a>
+      <a onclick="showSection('about')">About</a>
+      <button id="logoutBtn" onclick="logout()">Logout</button>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+
+<!-- Home Section -->
+<section id="home">
+  <h2>Available Books</h2>
+  <div class="books">
+    <div class="book" onclick="openStory(1)"><h3>Sheekooyin Farxad</h3></div>
+    <div class="book" onclick="openStory(2)"><h3>Qisoyin Xusuus Leh</h3></div>
+    <div class="book" onclick="openStory(3)"><h3>Taariikh Hore</h3></div>
+    <div class="book" onclick="openStory(4)"><h3>Jacaylka Dhalinyarada</h3></div>
+    <div class="book" onclick="openStory(5)"><h3>Sheekooyin & Qisoyin</h3></div>
+  </div>
+</section>
+
+<!-- About Section -->
+<section id="about" style="display:none;">
+  <h2>About</h2>
+  <p>
+    Book Store waa website FREE ah oo loogu talagalay ardayda baranaya programming.
+    Dhammaan buugaagta waa bilaash, sheekooyinkana waxaa la akhrisan karaa kaliya marka user-ku galo.
+  </p>
+</section>
+
+<!-- Story Section -->
+<section id="story" style="display:none;">
+  <h2 id="storyTitle"></h2>
+  <p><b>Qoraa:</b> <span id="storyAuthor"></span></p>
+  <div id="storyContent"></div>
+  <button onclick="backHome()" class="backBtn">Back to Home</button>
+</section>
+
+</main>
+</div>
+
+<script src="book store.js"></script>
+</body>
+</html>
